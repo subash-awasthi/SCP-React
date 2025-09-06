@@ -1,0 +1,37 @@
+[
+  {
+    "id": "SCP-002",
+    "objectClass": "Euclid",
+    "image": "/800px-SCP002.jpg",
+    "procedures": "SCP-002 is to remain connected to a suitable power supply at all times to keep it in a recharging mode. In case of power outage, the Emergency Containment Team must be deployed within 5 minutes of outage. Until full lockdown is restored, SCP-002 must remain under constant supervision.",
+    "description": "SCP-002 resembles a tumorous, fleshy growth with a volume of approximately 60 cubic meters. An iron valve hatch on one side leads to its interior, which appears to be a standard low-rent apartment of modest size. One wall of the room contains a single window, though no opening is visible from the exterior."
+  },
+  {
+    "id": "SCP-003",
+    "objectClass": "Euclid",
+    "image": "/SCP-003.jpg",
+    "procedures": "SCP-003 must be connected to a dedicated power source at all times. Under no circumstances should personnel attempt to disconnect SCP-003-1 from SCP-003-2. Maintenance is to be performed only by Level 4 personnel.",
+    "description": "SCP-003 consists of two components. SCP-003-1 appears to be a partially biological motherboard of unknown origin. SCP-003-2 is a stone tablet of unknown composition, covered in a pattern resembling circuitry. When in proximity, SCP-003-2 regulates the anomalous properties of SCP-003-1."
+  },
+  {
+    "id": "SCP-004",
+    "objectClass": "Euclid",
+    "image": "/SCP004_door.jpg",
+    "procedures": "SCP-004-1 must remain sealed at all times except under controlled testing. Keys designated SCP-004-2 through SCP-004-13 are to be kept in a secure container and only removed with proper authorization. Testing is to be conducted in a secure facility with no fewer than two armed guards present.",
+    "description": "SCP-004 consists of an old wooden barn door (SCP-004-1) and a set of 12 rusted steel keys (SCP-004-2 through SCP-004-13). When a correct key is used, SCP-004-1 opens to various alternate realities. Incorrect keys have resulted in extreme dismemberment of test subjects."
+  },
+  {
+    "id": "SCP-005",
+    "objectClass": "Safe",
+    "image": "/SCP-005.jpg",
+    "procedures": "SCP-005 is to be kept in a secure storage facility. Due to its useful nature, access may be granted to Level 3 personnel with proper clearance. Under no circumstances should SCP-005 be used for purposes other than testing.",
+    "description": "SCP-005 is a seemingly ordinary key of unremarkable make and design. However, it has been shown to open any lock, regardless of shape or function. Its anomalous ability makes it a valuable asset, though it presents significant security risks if misused."
+  },
+  {
+    "id": "SCP-006",
+    "objectClass": "Safe",
+    "image": "/SCP-006.jpg",
+    "procedures": "Access to SCP-006 is strictly limited to Level 4 personnel. All usage must be approved by O5 Command. Testing on SCP-006’s properties may only be conducted in specialized containment chambers under strict supervision.",
+    "description": "SCP-006 is a small spring located 60 km west of █████████. The liquid produced by the spring has extraordinary rejuvenating properties, capable of regenerating tissue, curing diseases, and significantly prolonging human lifespan."
+  }
+]
